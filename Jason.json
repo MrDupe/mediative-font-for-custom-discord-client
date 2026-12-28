@@ -8,21 +8,21 @@
     }
   ],
   "main": {
-    "ggsans-normal": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-medium": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-bold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-extrabold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-normal-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-medium-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-semibold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-bold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "ggsans-extrabold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "noto-sans-normal": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "noto-sans-medium": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "noto-sans-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "noto-sans-bold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "noto-sans-extrabold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
-    "source-code-pro-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF"
+    "ggsans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-normal-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-medium-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-semibold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-bold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "ggsans-extrabold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "noto-sans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "noto-sans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "noto-sans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "noto-sans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "noto-sans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
+    "source-code-pro-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF"
   }
 }
