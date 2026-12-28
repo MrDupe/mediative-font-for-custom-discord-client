@@ -1,0 +1,28 @@
+{
+  "spec": 1,
+  "name": "Meditative",
+  "description": "Meditative font",
+  "authors": [
+    {
+      "name": "UI Creative"
+    }
+  ],
+  "main": {
+    "ggsans-normal": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-medium": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-bold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-extrabold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-normal-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-medium-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-semibold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-bold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "ggsans-extrabold-italic": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "noto-sans-normal": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "noto-sans-medium": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "noto-sans-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "noto-sans-bold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "noto-sans-extrabold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF",
+    "source-code-pro-semibold": "ВАША_ПРЯМАЯ_ССЫЛКА_НА_MEDITATIVE.TTF"
+  }
+}
