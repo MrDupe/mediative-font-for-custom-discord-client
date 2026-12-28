@@ -8,21 +8,21 @@
     }
   ],
   "main": {
-    "ggsans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-normal-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-medium-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-semibold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-bold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "ggsans-extrabold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "noto-sans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "noto-sans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "noto-sans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "noto-sans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "noto-sans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF",
-    "source-code-pro-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf.TTF"
+    "ggsans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-normal-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-medium-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-semibold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-bold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "ggsans-extrabold-italic": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "noto-sans-normal": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "noto-sans-medium": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "noto-sans-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "noto-sans-bold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "noto-sans-extrabold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf",
+    "source-code-pro-semibold": "https://raw.githubusercontent.com/MrDupe/mediative-font-for-custom-discord-client/main/Meditative.ttf"
   }
 }
